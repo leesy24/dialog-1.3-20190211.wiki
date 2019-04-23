@@ -5,4 +5,6 @@ $ ./configure --host=i486-openwrt-linux --with-curses-dir=/home/leesy/OpenWrt-or
 
 $ make
 
+$ i486-openwrt-linux-strip dialog
+
 ```
