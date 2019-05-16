@@ -5,6 +5,6 @@ $ ./configure --host=x86_64-openwrt-linux --with-curses-dir=/opt/target-x86_64_u
 
 $ make
 
-$ i486-openwrt-linux-strip dialog
+$ x86_64-openwrt-linux-strip dialog
 
 ```
